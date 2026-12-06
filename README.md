@@ -75,6 +75,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0940-distinct-subsequences-ii](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0940-distinct-subsequences-ii/) | Hard |
 | [1021-remove-outermost-parentheses](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
+| [1392-longest-happy-prefix](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1392-longest-happy-prefix/) | Hard |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/bharath-0309/Leetcode-Problems/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2430-maximum-deletions-on-a-string](https://github.com/bharath-0309/Leetcode-Problems/tree/main/2430-maximum-deletions-on-a-string/) | Hard |
@@ -350,23 +351,28 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0214-shortest-palindrome](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0214-shortest-palindrome/) | Hard |
 | [0336-palindrome-pairs](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0336-palindrome-pairs/) | Hard |
+| [1392-longest-happy-prefix](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1392-longest-happy-prefix/) | Hard |
 | [2430-maximum-deletions-on-a-string](https://github.com/bharath-0309/Leetcode-Problems/tree/main/2430-maximum-deletions-on-a-string/) | Hard |
 ## Rolling Hash
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0214-shortest-palindrome](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0214-shortest-palindrome/) | Hard |
+| [1392-longest-happy-prefix](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1392-longest-happy-prefix/) | Hard |
 | [2430-maximum-deletions-on-a-string](https://github.com/bharath-0309/Leetcode-Problems/tree/main/2430-maximum-deletions-on-a-string/) | Hard |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0214-shortest-palindrome](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0214-shortest-palindrome/) | Hard |
+| [1392-longest-happy-prefix](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1392-longest-happy-prefix/) | Hard |
 | [2430-maximum-deletions-on-a-string](https://github.com/bharath-0309/Leetcode-Problems/tree/main/2430-maximum-deletions-on-a-string/) | Hard |
 ## Z Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0214-shortest-palindrome](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0214-shortest-palindrome/) | Hard |
+| [1392-longest-happy-prefix](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1392-longest-happy-prefix/) | Hard |
 ## Knuth–Morris–Pratt Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0214-shortest-palindrome](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0214-shortest-palindrome/) | Hard |
+| [1392-longest-happy-prefix](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1392-longest-happy-prefix/) | Hard |
 <!---LeetCode Topics End-->
