@@ -219,6 +219,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1690-stone-game-vii](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1690-stone-game-vii/) | Medium |
 | [1872-stone-game-viii](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1872-stone-game-viii/) | Hard |
 | [2430-maximum-deletions-on-a-string](https://github.com/bharath-0309/Leetcode-Problems/tree/main/2430-maximum-deletions-on-a-string/) | Hard |
+| [3241-time-taken-to-mark-all-nodes](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3241-time-taken-to-mark-all-nodes/) | Hard |
 | [3524-find-x-value-of-array-i](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3524-find-x-value-of-array-i/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -282,6 +283,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [1631-path-with-minimum-effort](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/bharath-0309/Leetcode-Problems/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [3241-time-taken-to-mark-all-nodes](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3241-time-taken-to-mark-all-nodes/) | Hard |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -342,6 +344,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/bharath-0309/Leetcode-Problems/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [3241-time-taken-to-mark-all-nodes](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3241-time-taken-to-mark-all-nodes/) | Hard |
 ## Eulerian Circuit
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -406,4 +409,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0303-range-sum-query-immutable](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0304-range-sum-query-2d-immutable](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
+## Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3241-time-taken-to-mark-all-nodes](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3241-time-taken-to-mark-all-nodes/) | Hard |
+## DP on Trees
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3241-time-taken-to-mark-all-nodes](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3241-time-taken-to-mark-all-nodes/) | Hard |
 <!---LeetCode Topics End-->
