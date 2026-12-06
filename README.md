@@ -34,6 +34,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0088-merge-sorted-array](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0088-merge-sorted-array/) | Easy |
 | [0336-palindrome-pairs](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0336-palindrome-pairs/) | Hard |
 | [0486-predict-the-winner](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0486-predict-the-winner/) | Medium |
+| [0809-expressive-words](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0809-expressive-words/) | Medium |
 | [0835-image-overlap](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0835-image-overlap/) | Medium |
 | [0877-stone-game](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0877-stone-game/) | Medium |
 | [1140-stone-game-ii](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1140-stone-game-ii/) | Medium |
@@ -70,6 +71,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0214-shortest-palindrome](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0214-shortest-palindrome/) | Hard |
 | [0301-remove-invalid-parentheses](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0336-palindrome-pairs](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0336-palindrome-pairs/) | Hard |
+| [0809-expressive-words](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0809-expressive-words/) | Medium |
 | [0856-score-of-parentheses](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [0940-distinct-subsequences-ii](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0940-distinct-subsequences-ii/) | Hard |
@@ -115,6 +117,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0088-merge-sorted-array](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0088-merge-sorted-array/) | Easy |
+| [0809-expressive-words](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0809-expressive-words/) | Medium |
 | [3766-minimum-operations-to-make-binary-palindrome](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3766-minimum-operations-to-make-binary-palindrome/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
