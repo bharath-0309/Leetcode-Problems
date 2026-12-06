@@ -77,6 +77,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0214-shortest-palindrome](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0214-shortest-palindrome/) | Hard |
 | [0301-remove-invalid-parentheses](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0336-palindrome-pairs](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0336-palindrome-pairs/) | Hard |
+| [0551-student-attendance-record-i](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0551-student-attendance-record-i/) | Easy |
 | [0809-expressive-words](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0809-expressive-words/) | Medium |
 | [0856-score-of-parentheses](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
