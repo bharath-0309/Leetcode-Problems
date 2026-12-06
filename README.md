@@ -78,6 +78,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1392-longest-happy-prefix](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1392-longest-happy-prefix/) | Hard |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/bharath-0309/Leetcode-Problems/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
+| [2223-sum-of-scores-of-built-strings](https://github.com/bharath-0309/Leetcode-Problems/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 | [2430-maximum-deletions-on-a-string](https://github.com/bharath-0309/Leetcode-Problems/tree/main/2430-maximum-deletions-on-a-string/) | Hard |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3274-check-if-two-chessboard-squares-have-the-same-color/) | Easy |
@@ -236,6 +237,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0004-median-of-two-sorted-arrays](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [1631-path-with-minimum-effort](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
+| [2223-sum-of-scores-of-built-strings](https://github.com/bharath-0309/Leetcode-Problems/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 | [3766-minimum-operations-to-make-binary-palindrome](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3766-minimum-operations-to-make-binary-palindrome/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -352,27 +354,36 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0214-shortest-palindrome](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0214-shortest-palindrome/) | Hard |
 | [0336-palindrome-pairs](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0336-palindrome-pairs/) | Hard |
 | [1392-longest-happy-prefix](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1392-longest-happy-prefix/) | Hard |
+| [2223-sum-of-scores-of-built-strings](https://github.com/bharath-0309/Leetcode-Problems/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 | [2430-maximum-deletions-on-a-string](https://github.com/bharath-0309/Leetcode-Problems/tree/main/2430-maximum-deletions-on-a-string/) | Hard |
 ## Rolling Hash
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0214-shortest-palindrome](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0214-shortest-palindrome/) | Hard |
 | [1392-longest-happy-prefix](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1392-longest-happy-prefix/) | Hard |
+| [2223-sum-of-scores-of-built-strings](https://github.com/bharath-0309/Leetcode-Problems/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 | [2430-maximum-deletions-on-a-string](https://github.com/bharath-0309/Leetcode-Problems/tree/main/2430-maximum-deletions-on-a-string/) | Hard |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0214-shortest-palindrome](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0214-shortest-palindrome/) | Hard |
 | [1392-longest-happy-prefix](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1392-longest-happy-prefix/) | Hard |
+| [2223-sum-of-scores-of-built-strings](https://github.com/bharath-0309/Leetcode-Problems/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 | [2430-maximum-deletions-on-a-string](https://github.com/bharath-0309/Leetcode-Problems/tree/main/2430-maximum-deletions-on-a-string/) | Hard |
 ## Z Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0214-shortest-palindrome](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0214-shortest-palindrome/) | Hard |
 | [1392-longest-happy-prefix](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1392-longest-happy-prefix/) | Hard |
+| [2223-sum-of-scores-of-built-strings](https://github.com/bharath-0309/Leetcode-Problems/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 ## Knuth–Morris–Pratt Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0214-shortest-palindrome](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0214-shortest-palindrome/) | Hard |
 | [1392-longest-happy-prefix](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1392-longest-happy-prefix/) | Hard |
+| [2223-sum-of-scores-of-built-strings](https://github.com/bharath-0309/Leetcode-Problems/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
+## Suffix Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2223-sum-of-scores-of-built-strings](https://github.com/bharath-0309/Leetcode-Problems/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 <!---LeetCode Topics End-->
