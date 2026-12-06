@@ -32,6 +32,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0088-merge-sorted-array](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0088-merge-sorted-array/) | Easy |
+| [0304-range-sum-query-2d-immutable](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [0336-palindrome-pairs](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0336-palindrome-pairs/) | Hard |
 | [0486-predict-the-winner](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0486-predict-the-winner/) | Medium |
 | [0809-expressive-words](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0809-expressive-words/) | Medium |
@@ -216,6 +217,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0304-range-sum-query-2d-immutable](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [1140-stone-game-ii](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1140-stone-game-ii/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1872-stone-game-viii](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1872-stone-game-viii/) | Hard |
@@ -285,6 +287,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0304-range-sum-query-2d-immutable](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [0835-image-overlap](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0835-image-overlap/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [3030-find-the-grid-of-region-average](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3030-find-the-grid-of-region-average/) | Medium |
@@ -391,4 +394,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2223-sum-of-scores-of-built-strings](https://github.com/bharath-0309/Leetcode-Problems/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0304-range-sum-query-2d-immutable](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 <!---LeetCode Topics End-->
