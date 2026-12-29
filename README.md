@@ -78,6 +78,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0115-distinct-subsequences](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0115-distinct-subsequences/) | Hard |
 | [0171-excel-sheet-column-number](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0214-shortest-palindrome](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0214-shortest-palindrome/) | Hard |
+| [0242-valid-anagram](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0242-valid-anagram/) | Easy |
 | [0301-remove-invalid-parentheses](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0336-palindrome-pairs](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0336-palindrome-pairs/) | Hard |
 | [0551-student-attendance-record-i](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0551-student-attendance-record-i/) | Easy |
@@ -108,6 +109,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0242-valid-anagram](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0242-valid-anagram/) | Easy |
 | [0336-palindrome-pairs](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0336-palindrome-pairs/) | Hard |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1695-maximum-erasure-value](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1695-maximum-erasure-value/) | Medium |
@@ -134,6 +136,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0088-merge-sorted-array/) | Easy |
+| [0242-valid-anagram](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0242-valid-anagram/) | Easy |
 | [1686-stone-game-vi](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1686-stone-game-vi/) | Medium |
 | [3767-maximize-points-after-choosing-k-tasks](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3767-maximize-points-after-choosing-k-tasks/) | Medium |
 ## Linked List
