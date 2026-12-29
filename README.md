@@ -59,6 +59,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3030-find-the-grid-of-region-average](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3030-find-the-grid-of-region-average/) | Medium |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3471-find-the-largest-almost-missing-integer/) | Easy |
 | [3524-find-x-value-of-array-i](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3524-find-x-value-of-array-i/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 | [3766-minimum-operations-to-make-binary-palindrome](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3766-minimum-operations-to-make-binary-palindrome/) | Medium |
 | [3767-maximize-points-after-choosing-k-tasks](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3767-maximize-points-after-choosing-k-tasks/) | Medium |
@@ -155,6 +156,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 | [3766-minimum-operations-to-make-binary-palindrome](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3766-minimum-operations-to-make-binary-palindrome/) | Medium |
 ## Greedy
@@ -232,6 +234,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2430-maximum-deletions-on-a-string](https://github.com/bharath-0309/Leetcode-Problems/tree/main/2430-maximum-deletions-on-a-string/) | Hard |
 | [3241-time-taken-to-mark-all-nodes](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3241-time-taken-to-mark-all-nodes/) | Hard |
 | [3524-find-x-value-of-array-i](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3524-find-x-value-of-array-i/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -357,6 +360,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/bharath-0309/Leetcode-Problems/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3241-time-taken-to-mark-all-nodes](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3241-time-taken-to-mark-all-nodes/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Eulerian Circuit
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -429,4 +433,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3241-time-taken-to-mark-all-nodes](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3241-time-taken-to-mark-all-nodes/) | Hard |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 <!---LeetCode Topics End-->
