@@ -8,6 +8,6 @@ class Solution {
         {
             moves+=Math.abs(num-mid);
         }
-        return moves;
+        return (int) moves;
     }
 }
