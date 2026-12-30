@@ -11,6 +11,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0009-palindrome-number](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0009-palindrome-number/) | Easy |
 | [0171-excel-sheet-column-number](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0486-predict-the-winner](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0486-predict-the-winner/) | Medium |
 | [0836-rectangle-overlap](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0836-rectangle-overlap/) | Easy |
 | [0877-stone-game](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0877-stone-game/) | Medium |
@@ -40,6 +41,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0304-range-sum-query-2d-immutable](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [0336-palindrome-pairs](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0336-palindrome-pairs/) | Hard |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0486-predict-the-winner](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0486-predict-the-winner/) | Medium |
 | [0809-expressive-words](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0809-expressive-words/) | Medium |
 | [0835-image-overlap](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0835-image-overlap/) | Medium |
@@ -147,6 +149,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0088-merge-sorted-array/) | Easy |
 | [0242-valid-anagram](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0242-valid-anagram/) | Easy |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/bharath-0309/Leetcode-Problems/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1686-stone-game-vi](https://github.com/bharath-0309/Leetcode-Problems/tree/main/1686-stone-game-vi/) | Medium |
 | [3767-maximize-points-after-choosing-k-tasks](https://github.com/bharath-0309/Leetcode-Problems/tree/main/3767-maximize-points-after-choosing-k-tasks/) | Medium |
 ## Linked List
